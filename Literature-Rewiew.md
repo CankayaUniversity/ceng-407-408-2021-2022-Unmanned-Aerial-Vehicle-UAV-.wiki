@@ -69,7 +69,7 @@ While preparing this report electrical, mechanical and software approaches of UA
 
 	DJI 1045 Propeller (x2 CCW & x2 CW)
 
-### 	Power Supply and Distribution Parts:
+### Power Supply and Distribution Parts:
 
 	11.1V 5200mAH 3S 25C Li-Po Battery
 
@@ -99,13 +99,13 @@ While preparing this report electrical, mechanical and software approaches of UA
 
 	720p 60fps Video Recording  or Higher Ability Camera 
 
-### 	Chassis:
+### Chassis:
 
         F450 (450mm) 
 
         The chassis will be designed originally. F450 chassis will be used as reference and improved as needed.
 
-### 	Other Necessary Parts:
+### Other Necessary Parts:
 
         Battery Protector Cover 
 
