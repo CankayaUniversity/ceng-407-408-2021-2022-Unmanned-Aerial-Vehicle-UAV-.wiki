@@ -1,1 +1,1 @@
-[Download Word Format - Literature Rewiew](https://docs.google.com/document/d/11sHHVsyfu1dmW3AEEvDMRuJnQUpjsT0k/edit?usp=sharing&ouid=109233784921100564070&rtpof=true&sd=true)
+[Download Word Format - Literature Rewiew](https://drive.google.com/uc?id=11sHHVsyfu1dmW3AEEvDMRuJnQUpjsT0k&export=download)
