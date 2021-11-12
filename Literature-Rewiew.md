@@ -7,10 +7,10 @@ This paper presents an embedded hardware/software architecture specially designe
 
 ## Introduction 
 
-    1.The Term “UAV”
+### 1.The Term “UAV”
 An Unmanned Aerial Vehicle (UAV) is an expression that identifies an aircraft that can fly without a pilot. Its combination of airframe and a computer system which combines sensors, GPS, cameras, servos, and CPUs this combined structure has to pilot quadcopter with no human intervention. Another common definition is that of an aircraft that is capable of flying in an autonomous way. 
     
-    2. Common Usage
+### 2. Common Usage
 Drones are being used in many different fields. The most common usage of drones are commercial aerial surveillance, remote sensing (geological surveying ), commercial and motion picture filmmaking, mineral exploration, disaster relief, construction, and lastly recreational use.
 
 ## Understanding of UAV
