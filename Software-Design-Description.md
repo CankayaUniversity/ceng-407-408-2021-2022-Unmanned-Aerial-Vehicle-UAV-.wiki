@@ -1,3 +1,8 @@
+# DESIGN LIFE CYCLE
+> We follow these steps to design and choose our drone components
+> 
+> ![design cylce](https://u.cubeupload.com/canates13/CreateFlowdrawio.png)
+>
 # MECHANICAL DESIGN
 ## 1)Conceptual Design 
 > ### Reference Design
