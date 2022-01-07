@@ -8,6 +8,11 @@
 > 
 > ![missin](https://u.cubeupload.com/canates13/missiondiagram.png)
 >
+# SOFTWARE DESIGN
+> Firstly Pi-Camera gathers images while the drone flies, and they are transported to raspberry pie to process. Image processing software searches for mission elements such as targets and tools. If it founds it stores their locations. And after the mapping process drone will go to their locations and perform tasks expectedly. Raspberry pi is the brain of a drone and makes decisions according to the image process and gives orders to the flight computer. The flight controller takes variables from sensors and adjusts motors accordingly.
+> 
+> ![imageprocess](https://u.cubeupload.com/canates13/imagedrawio.png)
+>
 # MECHANICAL DESIGN
 ## 1)Conceptual Design 
 > ### Reference Design
