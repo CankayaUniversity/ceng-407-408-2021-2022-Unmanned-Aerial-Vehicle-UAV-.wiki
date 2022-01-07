@@ -61,6 +61,70 @@ At the motor base of arm where the motor is fastened, inside hole’s wall thick
 >![leg](https://u.cubeupload.com/canates13/son14.png)
 > 
 >While designing a leg, first a coarse design is created. Under certain boundary conditions this designs’ equivalent stress level is 29MPa. Thus, the factor of safety F.S. = 1.7.
-
-
+> 
+>![legs](https://u.cubeupload.com/canates13/son13.png)
+> 
+>At final design we have mass reduction spaces but also, we have more strong and wide connection area. According to data shown the stress under certain conditions is 28MPa and the factor of safety F.S. = 1.8.
+> 
+>![massOfcoarseLeg](https://u.cubeupload.com/canates13/son12.png)
+> 
+>So, we can see that factor of safety is nearly equal and the mass is slightly changed. However, we gained a wide and strong connection area.
+## 3)	Topology Optimization 
+> 
+>![legss](https://u.cubeupload.com/canates13/son11.png)
+> 
+>Topology analysis has done on the coarse leg design and the mass of the leg is decreased by trimming the unnecessary mass from the 3D model. By this way we gained the ability of improving connection edge of the leg to the arm by adding extra mass on the structure.
+## 4)	Mass Estimation 
+> 
+>![table](https://u.cubeupload.com/canates13/son10.png)
+> 
+>We are calculating the total mass of known components as 1337g. With a margin of 163g because of the uncertainties and unknown masses of some components. We are estimating the total mass of the drone around 1.5kg. 
+## 5)	Thrust System Design
+>According to mass estimated and components selected, thrust calculations are done in the web site: [https://www.ecalc.ch/xcoptercalc.php. ](https://www.ecalc.ch/xcoptercalc.php. )
+>### Inputs:
+> 
+>![table1](https://u.cubeupload.com/canates13/drone.png)
+> 
+> 
+>![table-2](https://u.cubeupload.com/canates13/drone2.png)
+> 
+### Otputs:
+> 
+>![](https://u.cubeupload.com/canates13/drone3.png)
+> 
+>We can see that all the parameters which are important for a drone design are in the green areas except flight time but also flight time is close enough to the green area and 13.1 minute is enough to complete a mission in the competition of TEKNOFEST.
+## 6)	Prototype Production
+>### Arm Production
+>As a result of many attempts on 3D Printing Arm and Leg components of the drone, optimum 3D Printing settings are found as shown.
+> 
+>![table-4](https://u.cubeupload.com/canates13/son7.png)
+> 
+> 
+>![table-5](https://u.cubeupload.com/canates13/son6.png)
+> 
+>The arm is printed in this orientation because other orientations caused difficult support cleaning and low surface quality. In this orientation there are places where the printer is printing to the space but the distances between walls of the structure are not too much in this orientation. So the printer is capable to print the model nearly perfect.
+>### Fail Printings Because of the Wrong Orientation and Setting:
+> 
+>![arm1](https://u.cubeupload.com/canates13/son5.png)
+> 
+>Support cleaning was a big problem because the arm is printed as top surface at the bottom. Also, cleaning support from inside cavities was so difficult. As a result, surface quality is degraded.
+> 
+>![arm-2](https://u.cubeupload.com/canates13/son4.png)
+> 
+>In this error, inside holes’ wall was so thin, so printer couldn’t accomplish the mission.
+>### Successful Printing:
+> 
+>![arms3](https://u.cubeupload.com/canates13/son3.png)
+> 
+>The surface quality is satisfaction. Only the one side of the arm has support residue, but it can be cleaned easily by using emery. Also, there is no support residue inside the cavities.
+>### Leg Production:
+> 
+>![printed legs](https://u.cubeupload.com/canates13/son2.png)
+> 
+>Leg production was simpler than the arm production because of simpler geometry and not needing supports. Printer settings are same with arm, only difference was support setting was closed. Surface quality is satisfaction.
+>### Propeller Balancer Production:
+>Since the propeller balancers in the market are expensive and the mechanism can be modeled and printed easily. We did our own propeller balancer.
+> 
+>![properller balancr](https://u.cubeupload.com/canates13/son1.png)
+> 
 
