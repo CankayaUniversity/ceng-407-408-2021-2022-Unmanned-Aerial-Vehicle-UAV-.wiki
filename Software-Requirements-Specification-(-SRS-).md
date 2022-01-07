@@ -6,6 +6,20 @@ A single-board computer with a minimum of 2 GHz or faster processor speed and a 
 
 A flight control card will be used for all the information gathering needed for the main program to decide what is the next move that drones do and do not. So flight control card has to have the necessary sensors. Lastly a camera is needed for video input and one other camera is needed for visual presentation of flight.
 
+**2. Operating Systems**
+
+In raspberry pie, we will use Linux based operating system. And for autopilot software, we will use ArduPilot or ROS(Robot Operating System) these are works best with raspberry-pie and Emlid-Navio flight card.
+
+**3. Realtime Telemetry Flight Parameters**
+
+We will need real-time information software on our computers or smartphones so that we will keep track of our drone's real-time information like UAV range, height, speed, GNSS strength, remaining battery power, and warnings.
+We will use Ardu-Pilot for that.
+
+**4. Mission Planner ( Ardu-pilot)**
+
+This software requires Windows 10 or newer versions. Integrated mouse , keyboard and at least 2 Gb of ram for minimal usage.
+
+
 # **ELECTRICAL &amp; ELECTRONIC REQUIREMENTS SPECIFICATION**
 
 **1. Thrust System Requirements**
