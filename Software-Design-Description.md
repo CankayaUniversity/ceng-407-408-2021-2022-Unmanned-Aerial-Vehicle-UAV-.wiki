@@ -8,6 +8,29 @@
 > 
 > ![missin](https://u.cubeupload.com/canates13/missiondiagram.png)
 >
+# ELECTRICAL & ELECTRONICS DESIGN DOCUMENT
+>
+> 1.	**Connecting, Soldering and Installing Electronic Components**
+> 2.	Required components are prepared for connection, soldering and installing to the mother board. 
+> 3.	Connecting Motors To The Arm
+> 4.	Soldering Motors to the ESC 
+> 5.	Soldering ESCs to the PDB
+> 6.	Connecting ESC’s Signal Cable to the Flight Control
+> 7.	Installing Battery
+> 8.	Connecting Power Module with Battery & Connecting Signal Cable to the Flight Control Card
+> 9.	Connecting GPS Module, Telemetry and Receiver to the Flight Control Card
+> 10.	
+> 11.	**Electrical Specification of All Components**
+> 12.	3-Phase motor is coupled mechanically to the propellers.
+> 13.	ESCs have output of 5V/3A and power the 3-Phase motors.
+> 14.	PDB is connected to the Power Module’s 5.3 pinouts and Power module’s signal cable is connected to the Flight Control Card.
+> 15.	Battery have output of 11.1V and connected to the Power Module.
+> 16.	All ESCs are connected to the Flight Control Card’s 5V pinouts.
+> 17.	2.4 GHz / 12 Channel Receiver is connected to the Flight Control Card.
+> 18.	All additional external components are connected to the 5V pinouts.
+> 
+> ![elecdesign](https://u.cubeupload.com/canates13/UAVElectronicsSchema.png)
+>
 # SOFTWARE DESIGN
 > Firstly Pi-Camera gathers images while the drone flies, and they are transported to raspberry pie to process. Image processing software searches for mission elements such as targets and tools. If it founds it stores their locations. And after the mapping process drone will go to their locations and perform tasks expectedly. Raspberry pi is the brain of a drone and makes decisions according to the image process and gives orders to the flight computer. The flight controller takes variables from sensors and adjusts motors accordingly.
 > 
