@@ -120,5 +120,11 @@ While preparing this report electrical, mechanical and software approaches of UA
 	Cutting Mat
 
 	All other mechanical assembling parts like screws, bolts, screw drivers, etc.
-# REFERENCES
+# References
+
+* [https://www.dronezon.com/learn-about-drones-quadcopters/what-is-drone-technology-or-how-does-drone-technology-work/](https://www.dronezon.com/learn-about-drones-quadcopters/what-is-drone-technology-or-how-does-drone-technology-work/)
+
+* [https://ardupilot.org/](https://ardupilot.org/)
+
+*
 
