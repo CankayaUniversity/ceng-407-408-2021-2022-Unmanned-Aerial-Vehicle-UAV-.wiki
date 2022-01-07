@@ -64,7 +64,7 @@ Most of the electrical parts of a UAV are several parts that need to be connecte
 B. **Battery Charger**
 C. **Multimeter**
 
-**MECHANICAL REQUIREMENTS SPECIFICATION**
+# **MECHANICAL REQUIREMENTS SPECIFICATION**
 
 **3.1 3D Model Requirements**
 
