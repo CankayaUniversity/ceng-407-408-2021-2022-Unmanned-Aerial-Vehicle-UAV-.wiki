@@ -126,5 +126,5 @@ While preparing this report electrical, mechanical and software approaches of UA
 
 * [https://ardupilot.org/](https://ardupilot.org/)
 
-*
+* [https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle](https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle)
 
