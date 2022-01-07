@@ -47,5 +47,20 @@ At the motor base of arm where the motor is fastened, inside hole’s wall thick
 >![massreference](https://u.cubeupload.com/canates13/son17.png)
 > 
 > Mass of reference arm under certain printing conditions without supports is 33g
+> 
+>![arms](https://u.cubeupload.com/canates13/son16.png)
+> 
+>Under the certain boundary conditions the maximum equivalent von mises stress of new arm is equal to 7.1MPa. The yield strength of the PLA filament around 50MPa in the market. According to these data factor of safety F.S.= 7.
+> 
+>![masOfArm](https://u.cubeupload.com/canates13/son15.png)
+> 
+>Mass of reference arm under certain printing conditions without supports is 46g.
+>As a result, we can see that F.S. of the arm is increase from 1.9 to 7 which means 268% improvement. At this time the mass is increased from 33g to just 46g which means an only 39% increase.
+>### Leg
+> 
+>![leg](https://u.cubeupload.com/canates13/son14.png)
+> 
+>While designing a leg, first a coarse design is created. Under certain boundary conditions this designs’ equivalent stress level is 29MPa. Thus, the factor of safety F.S. = 1.7.
+
 
 
