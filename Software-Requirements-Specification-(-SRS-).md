@@ -23,6 +23,7 @@ This software requires Windows 10 or newer versions. Integrated mouse , keyboard
 # **ELECTRICAL &amp; ELECTRONIC REQUIREMENTS SPECIFICATION**
 
 **1. Thrust System Requirements**
+
   A. **Motor**
 
 Brushless DC motor selection will be adjusted by considering the weight of the total body and other equipment and the amount of total energy storage. The so-called KV rating of the motor is representing the ratio of the motor&#39;s unloaded rpm to the peak voltage. KV will be chosen by the drone&#39;s weight.
@@ -40,6 +41,7 @@ The normal current provided by the ESC will be 40A.
 Since Quadcopter has 4 motors and 4 ESCs attached to them, a power distribution process is needed. ESC is run by a single battery pack and a single battery pack has only one DC output, i.e. one positive wire and one negative wire. Thus, it needs to be extended into 4 connection wires in order to distribute all the needed energy to the ESCs and then motors.
 
 **2. Energy Storage Requirements**
+
   A. **Battery**
 
 The main energy source of a UAV is a **LiPo** battery. In almost every aerial application, LiPo batteries are used instead of other lithium variations. LiPo batteries have lesser weight and a high discharge ratio which gives the vehicle a higher capacity for energy usage.
@@ -71,11 +73,13 @@ The software will be loaded into a flight control card.
 Telecommunication requirements will be chosen considering the range between receiver and transmitter. Although there is no need to interrupt the drone with a remote controller due to autopilot, still there will be a GPS antenna, receiver, and telemetry.
 
 3. Environmental Hardware
+
 A. **Connectors**
 
 Most of the electrical parts of a UAV are several parts that need to be connected to the proper location. ESC, Power Distribution Board, etc. all need to be connected via a connector.
 
 B. **Battery Charger**
+
 C. **Multimeter**
 
 # **MECHANICAL REQUIREMENTS SPECIFICATION**
