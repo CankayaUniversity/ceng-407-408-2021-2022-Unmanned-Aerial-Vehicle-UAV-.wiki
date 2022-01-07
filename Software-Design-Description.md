@@ -3,6 +3,11 @@
 > 
 > ![design cylce](https://u.cubeupload.com/canates13/CreateFlowdrawio.png)
 >
+# MISSION DESIGN
+> Our drone will follow these steps in order to complete misson
+> 
+> ![missin](https://u.cubeupload.com/canates13/missiondiagram.png)
+>
 # MECHANICAL DESIGN
 ## 1)Conceptual Design 
 > ### Reference Design
