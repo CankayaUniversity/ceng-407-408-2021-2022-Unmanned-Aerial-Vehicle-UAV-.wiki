@@ -72,7 +72,7 @@ The software will be loaded into a flight control card.
 
 Telecommunication requirements will be chosen considering the range between receiver and transmitter. Although there is no need to interrupt the drone with a remote controller due to autopilot, still there will be a GPS antenna, receiver, and telemetry.
 
-3. Environmental Hardware
+**3. Environmental Hardware**
 
 A. **Connectors**
 
