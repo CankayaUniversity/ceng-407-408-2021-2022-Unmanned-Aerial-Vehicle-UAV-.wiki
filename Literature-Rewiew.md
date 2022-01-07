@@ -129,3 +129,5 @@ While preparing this report electrical, mechanical and software approaches of UA
 * [https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle](https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle)
 
 * [https://rotordronepro.com/](https://rotordronepro.com/)
+
+* [https://www.getfpv.com/learn/fpv-essentials/](https://www.getfpv.com/learn/fpv-essentials/)
