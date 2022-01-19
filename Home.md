@@ -10,11 +10,11 @@
 2. [Project Plan](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/wiki/Project-Plan)
 3. [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/wiki/Software-Requirements-Specification-(-SRS-))
 4. [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/wiki/Software-Design-Description)
-5. [Project Report](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/main/Project_Report.pdf)
 ### Downloads
 1. [Download Word Format - Literature Rewiew](https://drive.google.com/uc?id=11sHHVsyfu1dmW3AEEvDMRuJnQUpjsT0k&export=download)
 2. [Project Plan Pdf](https://drive.google.com/uc?id=16O0OVf095S7Cdz4jSnNqAga3VPFd1BrV&export=download)
 3. [SRS Download](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/main/SRS.pdf)
-3. [SDD Download](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/main/SDD.pdf)
+4. [SDD Download](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/main/SDD.pdf)
+5. [Project Report](https://raw.githubusercontent.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/main/Project_Report.pdf)
 
 
