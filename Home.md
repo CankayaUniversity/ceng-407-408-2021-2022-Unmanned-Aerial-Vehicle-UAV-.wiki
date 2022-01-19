@@ -1,9 +1,8 @@
 ## [Project Website](https://yazgimm.wixsite.com/humblebee)
 ### Members
-![us](https://u.cubeupload.com/canates13/members.png)
-
+![AboutUs](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/blob/main/pictures/AboutUs.png)
 ### Advisors
-![Advisors](https://u.cubeupload.com/canates13/advisors.png)
+![Advisors](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/blob/main/pictures/Advisors.PNG)
 
 ### Contents
 1. [Literature Rewiew](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/wiki/Literature-Rewiew)
