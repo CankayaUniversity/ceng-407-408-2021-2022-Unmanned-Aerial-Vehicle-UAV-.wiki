@@ -122,14 +122,14 @@ At the motor base of arm where the motor is fastened, inside hole’s wall thick
 >According to mass estimated and components selected, thrust calculations are done in the web site: [https://www.ecalc.ch/xcoptercalc.php. ](https://www.ecalc.ch/xcoptercalc.php. )
 >### Inputs:
 > 
->![table1](https://u.cubeupload.com/canates13/drone.png)
+>![table1](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/blob/main/pictures/drone.png)
 > 
 > 
->![table-2](https://u.cubeupload.com/canates13/drone2.png)
+>![table-2](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/blob/main/pictures/drone2.png)
 > 
 ### Otputs:
 > 
->![](https://u.cubeupload.com/canates13/drone3.png)
+>![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Unmanned-Aerial-Vehicle-UAV-/blob/main/pictures/drone3.png)
 > 
 >We can see that all the parameters which are important for a drone design are in the green areas except flight time but also flight time is close enough to the green area and 13.1 minute is enough to complete a mission in the competition of TEKNOFEST.
 ## 6)	Prototype Production
